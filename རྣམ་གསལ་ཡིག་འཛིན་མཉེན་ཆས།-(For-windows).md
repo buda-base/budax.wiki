@@ -1,0 +1,106 @@
+# རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས།
+
+## Basic Usage: བཀོལ་སྤྱོད་ལམ་སྟོན།
+
+1. start docker: docker ཌོ་ཁར་མཉེན་ཆས་ཁ་ཕྱེ་ནས་འཇོག་དགོས། 
+
+2. open CMD Command Prompt: སྒེའུ་ཁུང་ནང་CMD དང་ཀུ་ཤུའི་ནང་Terminal ཁ་ཕྱེ་དགོས། 
+
+3. start namsel with the following command: CMD ནང་དུ་གཤམ་གྱི་ཡི་གེ་བླུགས་ནས་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་འགོ་འཛུགས་བྱེད་དགོས། 
+
+`docker start namsel`
+
+4. put tiff Black&White images in the “data” folder: དངོས་སུ་ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་ངེས་པར་.tiff Black&White ཡིན་དགོས། པར་དེ་དག་data ཞེས་པའི་ཡིག་སྣོད་ནང་ལྡུག་དགོས། 
+
+5. run namsel with one of the following command: ཁྱེད་ཀྱིས་ཡིག་འཛིན་བྱ་རྒྱུ་དེ་རིགས་གང་ཡིན་བལྟས་ཏེ་གཤམ་གྱི་ཚིག་དུམ་གང་རུང་ཞིག་ལྡུག་དགོས། དང་པོ་དཔེ་ཆ་སྣ་རིང་དང། གཉིས་པ་དེང་དུས་དཔེ་ཆ་ལ་ཡིན། 
+
+`docker exec namsel ./pecha`
+
+`docker exec namsel ./book`
+
+6. get your text in the “ocr_output.txt” file: ཡིག་འཛིན་བྱས་ཟིན་པ་རྣམས་ data ཟེར་བའི་ཡིག་སྣོད་ནང་ .txt ཞེས་པ་དེ་ཡིན།
+
+7. put new images and OCR them again with the same command: བཤེར་པར་རམ་པར་བརྗེས་ནས་ཡང་བསྐྱར་གོང་བཞིན་ཡིག་འཛིན་བྱ་ཆོག 
+
+`docker exec namsel ./pecha`
+
+
+## Trouble-shooting དཀའ་གནད་སེལ་བ།
+
+1.  IF you see the following Error གལ་སྲིད་འོག་གི་གནད་དོན་བྱུང་ཚེ། 
+
+      `docker: Error response from daemon: Conflict. The container name "/namsel" is already in use by `
+      `container"73841d76d146dd45e297679604c7bca2a17631e9f6c70631aeeb26f7226dfabc". You have to remove (or rename) `
+      `that container to be able to reuse that name.`
+  
+  *  Run the following command one by one. གཤམ་དུ་ཡོད་པའི་ཚིག་དུམ་རེ་རེ་བཞིན་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+          
+`Docker stop namsel`
+
+`Docker rm namsel`
+
+## Install in Windows སྒེའུ་ཁུང་གློག་ཀླད་ནང་འཇུག་སྤྲོད།
+1. Requirments. དགོས་ངེས་ཆ་རྐྱེན་ཁག
+
+System | Requirments
+------|----------
+Windows| Window 10 Pro, 64bits 
+Windows| Windows 8, 64bits
+
+གློག་ཀླད། | དགོས་ངེས་ཆ་རྐྱེན་རྣམས།
+------|----------
+སྒེའུ་ཁུང་རྟགས་ཅན། | Window 10 Pro, 64bits 
+སྒེའུ་ཁུང་རྟགས་ཅན། | Windows 8, 64bits
+
+2. download docker here. འོག་གི་དྲ་ཐག་བརྒྱུད་ནས་ docker མཉེན་ཆས་ཕབ་ལེན་བྱོས། 
+     *  [Docker for Windows སྒེའུ་ཁུང་གློག་ཀླད།](https://github.com/buda-base/budax/releases/download/v.2.0.0.3159/Docker.for.Windows.Installer.exe)
+
+3. Install the download file. 
+4. Start the 
+3. Press "ok" if message in the following picture appears(in windows). 
+      
+      ![hyper-v](https://github.com/buda-base/budax/blob/master/Namselocrhyperv.PNG?raw=true)
+
+4. [Download docker-namsel-ocr image here. དྲ་ཐག་འདི་བརྒྱུད་ནས་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
+
+5. In Mac, Run the following command to open the downloaded docker-namsel-ocr image in .tar format.  ཀུ་ཤུ་རྟགས་ཅན་གྱི་གློག་ཀླད་ནང་གོང་གི་དྲ་ཐག་ནས་ཚོད་ལྟའི་ཡིག་ཆ་དེ་ཕབ་ལེན་བྱས་དུས་.zip ནང་ཕབ་ལེན་བྱ་ཡོང་། དེ་unzip འམ་ཁ་གཏོར་བ་ལ། 
+
+     *  དང་པོ། སྒེའུ་ཁུང་གློག་ཀླད་ནང་Command Prompt དང་ཀུ་ཤུ་གློག་ཀླད་ནང་Terminal སྒོ་ཕྱེས་ཏེ། དེའི་ནང་unzip བྲིས་ཏེ་དེའི་འཕྲོར་ཕབ་ལེན་བྱས་ཟིན་པའི་ཡིག་ཆའི་དེའི་ཁ་བྱང་(PATH) བཤུས་ནས་ལྡུག་དགོས། དཔེར་ན། 
+`unzip /Users/jyo/Desktop/namsel.latest.zip` འདི་ལྟར་བྱས་ན་ཡིག་ཆ་དེ་ `namsel.latest.tar` འདི་ལྟར་བསྒྱུར་ཡོང་།
+
+6. load docker-namsel-ocr image file ཌོ་ཁར་(Docker)མཉེན་ཆས་དང་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་གཉིས་མཐུད་སྦྱོར་ཡིག་ཆ་ཕབ་ལེན་བྱ་དགོས།
+        
+     *  `docker load < /Users/drong/Desktop/namsel.latest.tar` སྒེའུ་ཁུང་གློག་ཀླད་ནང་ `Command Prompt` སྒོ་ཕྱེས་ཏེ་ `docker load < /Users/jyo/Desktop/namsel.latest.tar` ལྟ་བུ་བྲིས་ཏེ་མངགས་ན་ཐད་ཀར་མཐུད་སྦྱོར་བྱ་འགྲོ།
+
+7. Create folder on your desktop རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
+        
+         namsel-ocr/data
+
+8. Copy the folder path ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
+        
+      དཔེར་ན།   /Users/drong/Desktop/namsel-ocr/data
+
+9. Replace the [PATH] in the following command with folder address གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་ PATH ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
+      
+`docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
+
+10. Run the following command in CMD འོག་གི་བཀའ་བརྡ་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+
+`docker run -itd --name namsel -v /Users/drong/Desktop/namsel-ocr/data:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
+
+11. Press "share it" if the following message in picture appears.
+ 
+       ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
+
+9. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
+
+## Advanced Usage:
+
+Changing the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
+འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་མཐར་གྱི་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། 
+
+`docker exec namsel ./preprocess [threshold value] l2`
+
+གནས་ཚུལ་རྒྱས་པ་དགོས་ཚེ་གཤམ་གྱི་དྲ་རྒྱར་གཟིགས།
+
+Check https://hub.docker.com/r/thubtenrigzin/docker-namsel-ocr/ for more information!
