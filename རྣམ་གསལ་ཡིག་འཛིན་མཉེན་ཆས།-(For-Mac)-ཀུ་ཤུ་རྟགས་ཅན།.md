@@ -54,7 +54,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 ཀུ་ཤུ་རྟགས་ཅན། | ཀུ་ཤུ་རྟགས་ཅན་གྱི་ཐོན་ Version MacOS Sierra 10.12 ལས་དམའ་མི་རུང་།
 
 2. download docker here. ༈ འོག་གི་དྲ་ཐག་སྟེང་བསྣུན་ཏེ་ docker མཉེན་ཆས་ཕབ་ལེན་བྱོས། 
-- [Docker for Mac ཀུ་ཤུ་གློག་ཀླད།](https://github.com/buda-base/budax/releases/download/v.2.0.0.3158/Docker.dmg)
+- [Docker for Mac](https://github.com/buda-base/budax/releases/download/v.2.0.0.3158/Docker.dmg)
 ༈ ཀུ་ཤུ་རྟགས་ཅན་ནང་ཌོ་ཁར་docker མཉེན་ཆས་ཕབ་ལེན་བྱས་པ་ཙམ་གྱིས་འགྲིག དེའི་ནང་ཐོ་འགོད་སོགས་བྱ་མི་དགོས།
 
 3. [Download docker-namsel-ocr image here. དྲ་ཐག་འདིར་བསྣུན་ཏེ་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
