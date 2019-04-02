@@ -1,60 +1,66 @@
 # རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས།
+Content | དཀར་ཆག
+------|----------
+[Basick Usage]() | [བཀོལ་སྤྱོད་ལམ་སྟོན།]()
+[Trouble Shooting]() | [དཀའ་གནད་སེལ་བ།]() 
+[Install in Windows]()| [འཇུག་སྤྲོད།]() 
+[Advanced Usage]()| [བེད་སྤྱོད་གཞན།]() 
 
 ## Basic Usage: བཀོལ་སྤྱོད་ལམ་སྟོན།
 
-1. start docker: docker ཌོ་ཁར་མཉེན་ཆས་ཁ་ཕྱེ་ནས་འཇོག་དགོས། 
+1. start docker ༈ docker ཌོ་ཁར་མཉེན་ཆས་ཁ་ཕྱེ་ནས་འཇོག་དགོས། 
 
-2. open CMD Command Prompt: སྒེའུ་ཁུང་ནང་CMD དང་ཀུ་ཤུའི་ནང་Terminal ཁ་ཕྱེ་དགོས། 
+2. open CMD Command Prompt ༈ Command Prompt ཁ་ཕྱེ་དགོས། 
 
-3. start namsel with the following command: CMD ནང་དུ་གཤམ་གྱི་ཡི་གེ་བླུགས་ནས་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་འགོ་འཛུགས་བྱེད་དགོས། 
+3. start namsel with the following command ༈ CMD ནང་དུ་གཤམ་གྱི་ཡི་གེ་བླུགས་ནས་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་འགོ་འཛུགས་བྱེད་དགོས། 
 
 `docker start namsel`
 
-4. put tiff Black&White images in the “data” folder: དངོས་སུ་ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་ངེས་པར་.tiff Black&White ཡིན་དགོས། པར་དེ་དག་data ཞེས་པའི་ཡིག་སྣོད་ནང་ལྡུག་དགོས། 
+4. put tiff Black&White images in the “data” folder ༈ དངོས་སུ་ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་ངེས་པར་.tiff Black&White ཡིན་དགོས། པར་དེ་དག་data ཞེས་པའི་ཡིག་སྣོད་ནང་ལྡུག་དགོས། 
 
-5. run namsel with one of the following command: ཁྱེད་ཀྱིས་ཡིག་འཛིན་བྱ་རྒྱུ་དེ་རིགས་གང་ཡིན་བལྟས་ཏེ་གཤམ་གྱི་ཚིག་དུམ་གང་རུང་ཞིག་ལྡུག་དགོས། དང་པོ་དཔེ་ཆ་སྣ་རིང་དང། གཉིས་པ་དེང་དུས་དཔེ་ཆ་ལ་ཡིན། 
+5. run namsel with one of the following command ༈ ཁྱེད་ཀྱིས་ཡིག་འཛིན་བྱ་རྒྱུ་དེ་རིགས་གང་ཡིན་བལྟས་ཏེ་གཤམ་གྱི་ཚིག་དུམ་གང་རུང་ཞིག་ལྡུག་དགོས། དང་པོ་དཔེ་ཆ་སྣ་རིང་དང། གཉིས་པ་དེང་དུས་དཔེ་ཆ་ལ་ཡིན། 
 
 `docker exec namsel ./pecha`
 
 `docker exec namsel ./book`
 
-6. get your text in the “ocr_output.txt” file: ཡིག་འཛིན་བྱས་ཟིན་པ་རྣམས་ data ཟེར་བའི་ཡིག་སྣོད་ནང་ .txt ཞེས་པ་དེ་ཡིན།
+6. get your text in the “ocr_output.txt” file ༈ ཡིག་འཛིན་བྱས་ཟིན་པ་རྣམས་ data ཟེར་བའི་ཡིག་སྣོད་ནང་ .txt ཞེས་པ་དེ་ཡིན།
 
-7. put new images and OCR them again with the same command: བཤེར་པར་རམ་པར་བརྗེས་ནས་ཡང་བསྐྱར་གོང་བཞིན་ཡིག་འཛིན་བྱ་ཆོག 
+7. put new images and OCR them again with the same command ༈ བཤེར་པར་རམ་པར་བརྗེས་ནས་ཡང་བསྐྱར་གོང་བཞིན་ཡིག་འཛིན་བྱ་ཆོག 
 
 `docker exec namsel ./pecha`
 
 
 ## Trouble-shooting དཀའ་གནད་སེལ་བ།
 
-1.  IF you see the following Error གལ་སྲིད་འོག་གི་གནད་དོན་བྱུང་ཚེ། 
+1.  IF you see the following Error ༈ གལ་སྲིད་འོག་གི་གནད་དོན་བྱུང་ཚེ། 
 
       `docker: Error response from daemon: Conflict. The container name "/namsel" is already in use by"container"73841d
 76d146dd45e297679604c7bca2a17631e9f6c70631aeeb26f7226dfabc". You have to remove (or rename) that container to be able to reuse that name.`
   
-  *  Run the following command one by one. གཤམ་དུ་ཡོད་པའི་ཚིག་དུམ་རེ་རེ་བཞིན་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+  *  Run the following command one by one. ༈ གཤམ་དུ་ཡོད་པའི་ཚིག་དུམ་རེ་རེ་བཞིན་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
           
 `Docker stop namsel`
 
 `Docker rm namsel`
 
 
-2. If the message in the following picture appears. 
+2. If the message in the following picture appears. ༈ གལ་སྲིད་པར་ནང་དུ་ཡོད་པའི་དཀའ་གནད་བྱུང་ཚེ། 
 
    <img src="https://github.com/buda-base/budax/blob/master/hyperv02.PNG" alt="Hyper-V" width="550" height="190">
 
-Then do the following steps.
-     1. Open start.
-     2. Search and Open " Turn Window features on and off".
-     3. Search for "Hyper-V" in the list
-     4. Tick "Hyper-V"
-     5. Press "Ok"
-
+Then do the following steps. ༈ གཤམདུ་གསལ་བ་བཞིན་བྱོས། 
+* Open "Start". གློག་ཀླད་ཀྱི་ "Start" ༈ ཞེས་པའི་སྟེང་བསྣུན། 
+* Search and Open "Turn Window features on and off". ༈ "Turn Window features on and off" ཞེས་པ་འདི་བཙལ་ནས་ཁ་ཕྱེས་དགོས། 
+* Search for "Hyper-V" in the list. ༈ "Hyper-V" ཞེས་པ་འདི་འཚོལ། 
+* Select "Hyper-V". ༈ "Hyper-V" འདེམ། 
+* Press "Ok". ༈ དེ་ནས་ "Ok" ནོན། 
+* Press "restart computer". ༈ "restart computer" ནོན། 
 
 
 
 ## Install in Windows སྒེའུ་ཁུང་གློག་ཀླད་ནང་འཇུག་སྤྲོད།
-1. Requirments. དགོས་ངེས་ཆ་རྐྱེན་ཁག
+1. Requirments. ༈ དགོས་ངེས་ཆ་རྐྱེན་ཁག
 
 System | Requirments
 ------|----------
