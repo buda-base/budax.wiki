@@ -55,44 +55,39 @@ Windows| Windows 8, 64bits
 2. download docker here. འོག་གི་དྲ་ཐག་བརྒྱུད་ནས་ docker མཉེན་ཆས་ཕབ་ལེན་བྱོས། 
      *  [Docker for Windows སྒེའུ་ཁུང་གློག་ཀླད།](https://github.com/buda-base/budax/releases/download/v.2.0.0.3159/Docker.for.Windows.Installer.exe)
 
-3. Install the download file. 
-4. Start the 
-3. Press "ok" if message in the following picture appears(in windows). 
+3. Double Click on downloaded file *Docker.for.Windows.Installer.exe* to Install the docker
+4. Start docker by double click on the docker icon
+5. Press "ok" if message in the following picture appears(in windows). 
       
       ![hyper-v](https://github.com/buda-base/budax/blob/master/Namselocrhyperv.PNG?raw=true)
+6. [Download docker-namsel-ocr image here. དྲ་ཐག་འདི་བརྒྱུད་ནས་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
 
-4. [Download docker-namsel-ocr image here. དྲ་ཐག་འདི་བརྒྱུད་ནས་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
-
-5. In Mac, Run the following command to open the downloaded docker-namsel-ocr image in .tar format.  ཀུ་ཤུ་རྟགས་ཅན་གྱི་གློག་ཀླད་ནང་གོང་གི་དྲ་ཐག་ནས་ཚོད་ལྟའི་ཡིག་ཆ་དེ་ཕབ་ལེན་བྱས་དུས་.zip ནང་ཕབ་ལེན་བྱ་ཡོང་། དེ་unzip འམ་ཁ་གཏོར་བ་ལ། 
-
-     *  དང་པོ། སྒེའུ་ཁུང་གློག་ཀླད་ནང་Command Prompt དང་ཀུ་ཤུ་གློག་ཀླད་ནང་Terminal སྒོ་ཕྱེས་ཏེ། དེའི་ནང་unzip བྲིས་ཏེ་དེའི་འཕྲོར་ཕབ་ལེན་བྱས་ཟིན་པའི་ཡིག་ཆའི་དེའི་ཁ་བྱང་(PATH) བཤུས་ནས་ལྡུག་དགོས། དཔེར་ན། 
-`unzip /Users/jyo/Desktop/namsel.latest.zip` འདི་ལྟར་བྱས་ན་ཡིག་ཆ་དེ་ `namsel.latest.tar` འདི་ལྟར་བསྒྱུར་ཡོང་།
-
-6. load docker-namsel-ocr image file ཌོ་ཁར་(Docker)མཉེན་ཆས་དང་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་གཉིས་མཐུད་སྦྱོར་ཡིག་ཆ་ཕབ་ལེན་བྱ་དགོས།
+7. load docker-namsel-ocr image file. ཕབ་ལེན་བྱས་ཟིན་པའི་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ཌོ་ཁར་ནང་དུ་ཡར་འཇུག་བྱེད་སྟངས། 
         
-     *  `docker load < /Users/drong/Desktop/namsel.latest.tar` སྒེའུ་ཁུང་གློག་ཀླད་ནང་ `Command Prompt` སྒོ་ཕྱེས་ཏེ་ `docker load < /Users/jyo/Desktop/namsel.latest.tar` ལྟ་བུ་བྲིས་ཏེ་མངགས་ན་ཐད་ཀར་མཐུད་སྦྱོར་བྱ་འགྲོ།
+     * Open the command Prompt and load the as by writting following command. where */Users/drong/Desktop/namsel.latest.tar* is the file path. Replace it with file path from your computer. 
+ `docker load < /Users/drong/Desktop/namsel.latest.tar` སྒེའུ་ཁུང་གློག་ཀླད་ནང་ `Command Prompt` སྒོ་ཕྱེས་ཏེ་ `docker load < /Users/jyo/Desktop/namsel.latest.tar` ལྟ་བུ་བྲིས་ཏེ་མངགས་ན་ཐད་ཀར་མཐུད་སྦྱོར་བྱ་འགྲོ།
 
-7. Create folder on your desktop རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
+9. Create folder on your desktop རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
         
          namsel-ocr/data
 
-8. Copy the folder path ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
+10. Copy the folder path ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
         
       དཔེར་ན།   /Users/drong/Desktop/namsel-ocr/data
 
-9. Replace the [PATH] in the following command with folder address གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་ PATH ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
+11. Replace the [PATH] in the following command with folder address གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་ PATH ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
       
 `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
-10. Run the following command in CMD འོག་གི་བཀའ་བརྡ་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+12. Run the following command in CMD འོག་གི་བཀའ་བརྡ་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
 
 `docker run -itd --name namsel -v /Users/drong/Desktop/namsel-ocr/data:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
-11. Press "share it" if the following message in picture appears.
+13. Press "share it" if the following message in picture appears.
  
        ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
 
-9. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
+14. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
 
 ## Advanced Usage:
 
