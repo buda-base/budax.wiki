@@ -38,6 +38,21 @@
 
 `Docker rm namsel`
 
+
+2. If the message in the following picture appears. 
+
+   <img src="https://github.com/buda-base/budax/blob/master/hyperv02.PNG" alt="Hyper-V" width="550" height="190">
+
+Then do the following steps.
+     1. Open start.
+     2. Search and Open " Turn Window features on and off".
+     3. Search for "Hyper-V" in the list
+     4. Tick "Hyper-V"
+     5. Press "Ok"
+
+
+
+
 ## Install in Windows སྒེའུ་ཁུང་གློག་ཀླད་ནང་འཇུག་སྤྲོད།
 1. Requirments. དགོས་ངེས་ཆ་རྐྱེན་ཁག
 
@@ -63,11 +78,11 @@ Windows| Windows 8, 64bits
 
 7. load docker-namsel-ocr image file. ཕབ་ལེན་བྱས་ཟིན་པའི་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ཌོ་ཁར་ནང་དུ་ཡར་འཇུག་བྱེད་སྟངས། 
 
-Open the command Prompt and load the file as by writting following command. 
+    * Open the command Prompt and load the file as by writting following command. 
 
- `docker load < /Users/drong/Desktop/namsel.latest.tar `
+*  `docker load < /Users/drong/Desktop/namsel.latest.tar `
 
-Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. 
+    * Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. 
 
 
 
@@ -91,7 +106,7 @@ Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it wi
  
        ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
 
-14. That's it! Ready to use the namsel OCR. Check the [Basic]() usage to do the OCR. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
+14. That's it! Ready to use the namsel OCR. Check the [Basic Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows))  to do the OCR. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
 
 ## Advanced Usage:
 
