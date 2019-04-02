@@ -29,9 +29,8 @@
 
 1.  IF you see the following Error གལ་སྲིད་འོག་གི་གནད་དོན་བྱུང་ཚེ། 
 
-      `docker: Error response from daemon: Conflict. The container name "/namsel" is already in use by `
-      `container"73841d76d146dd45e297679604c7bca2a17631e9f6c70631aeeb26f7226dfabc". You have to remove (or rename) `
-      `that container to be able to reuse that name.`
+      `docker: Error response from daemon: Conflict. The container name "/namsel" is already in use by"container"73841d
+76d146dd45e297679604c7bca2a17631e9f6c70631aeeb26f7226dfabc". You have to remove (or rename) that container to be able to reuse that name.`
   
   *  Run the following command one by one. གཤམ་དུ་ཡོད་པའི་ཚིག་དུམ་རེ་རེ་བཞིན་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
           
@@ -55,23 +54,28 @@ Windows| Windows 8, 64bits
 2. download docker here. འོག་གི་དྲ་ཐག་བརྒྱུད་ནས་ docker མཉེན་ཆས་ཕབ་ལེན་བྱོས། 
      *  [Docker for Windows སྒེའུ་ཁུང་གློག་ཀླད།](https://github.com/buda-base/budax/releases/download/v.2.0.0.3159/Docker.for.Windows.Installer.exe)
 
-3. Double Click on downloaded file *Docker.for.Windows.Installer.exe* to Install the docker
+3. Double Click on downloaded file **Docker.for.Windows.Installer.exe** to Install the docker
 4. Start docker by double click on the docker icon
-5. Press "ok" if message in the following picture appears(in windows). 
+5. Press "ok" if message in the following picture appears. 
       
       ![hyper-v](https://github.com/buda-base/budax/blob/master/Namselocrhyperv.PNG?raw=true)
 6. [Download docker-namsel-ocr image here. དྲ་ཐག་འདི་བརྒྱུད་ནས་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
 
 7. load docker-namsel-ocr image file. ཕབ་ལེན་བྱས་ཟིན་པའི་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ཌོ་ཁར་ནང་དུ་ཡར་འཇུག་བྱེད་སྟངས། 
-        
-     * Open the command Prompt and load the as by writting following command. where */Users/drong/Desktop/namsel.latest.tar* is the file path. Replace it with file path from your computer. 
- `docker load < /Users/drong/Desktop/namsel.latest.tar` སྒེའུ་ཁུང་གློག་ཀླད་ནང་ `Command Prompt` སྒོ་ཕྱེས་ཏེ་ `docker load < /Users/jyo/Desktop/namsel.latest.tar` ལྟ་བུ་བྲིས་ཏེ་མངགས་ན་ཐད་ཀར་མཐུད་སྦྱོར་བྱ་འགྲོ།
+
+Open the command Prompt and load the file as by writting following command. 
+
+ `docker load < /Users/drong/Desktop/namsel.latest.tar `
+
+Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. 
+
+
 
 9. Create folder on your desktop རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
         
          namsel-ocr/data
 
-10. Copy the folder path ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
+10. Copy the folder path from your computer. རང་ཉིད་ཀྱི་གློག་ཀླད་ལས་བཟོས་མ་ཐག་པའི་རྣམ་གསལ་ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
         
       དཔེར་ན།   /Users/drong/Desktop/namsel-ocr/data
 
@@ -87,7 +91,7 @@ Windows| Windows 8, 64bits
  
        ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
 
-14. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
+14. That's it! Ready to use the namsel OCR. Check the [Basic]() usage to do the OCR. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
 
 ## Advanced Usage:
 
