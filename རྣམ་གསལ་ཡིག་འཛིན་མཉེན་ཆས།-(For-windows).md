@@ -10,9 +10,9 @@ Content | དཀར་ཆག
 
 1. start docker ༈ docker ཌོ་ཁར་མཉེན་ཆས་ཁ་ཕྱེ་ནས་འཇོག་དགོས། 
 
-2. open CMD Command Prompt ༈ Command Prompt ཁ་ཕྱེ་དགོས། 
+2. open Command Prompt ༈ Command Prompt ཁ་ཕྱེ་དགོས། 
 
-3. start namsel with the following command ༈ CMD ནང་དུ་གཤམ་གྱི་ཡི་གེ་བླུགས་ནས་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་འགོ་འཛུགས་བྱེད་དགོས། 
+3. start namsel with the following command ༈ Command Prompt ནང་དུ་གཤམ་གྱི་ཡི་གེ་བླུགས་ནས་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་འགོ་འཛུགས་བྱེད་དགོས། 
 
 `docker start namsel`
 
@@ -79,11 +79,11 @@ Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bit
 
 7. load docker-namsel-ocr image file. ༈ ཕབ་ལེན་བྱས་ཟིན་པའི་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ཌོ་ཁར་ནང་དུ་ཡར་འཇུག་བྱེད་སྟངས། 
 
-    * Open the command Prompt and load the file as by writting following command. ༈ 
+    * Open the command Prompt and load the file as by writting following command. ༈ Command Prompt ནང་འོག་གི་བཀའ་བརྡ་བླུགས་ནས་ཐོངས། 
 
 *  `docker load < /Users/drong/Desktop/namsel.latest.tar `
 
-    * Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. 
+    * Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. ༈ སྐབས་འདིའི་ **/Users/drong/Desktop/namsel.latest.tar** ནི་རང་ཉིད་ཀྱི་གློག་ཀླད་ནང་གོང་དུ་ཕབ་ལེན་བྱས་མ་ཐག་པའི་ཡིག་ཆའི་ཁ་བྱང་ཡིན། འདིའི་ཚབ་ལ་དོ་བདག་རང་ཉིད་ཀྱི་གློག་ཀླད་ནང་ཕབ་ལེན་བྱས་པའི་ཡིག་ཆའི་ཁ་བྱང་བླུགས།  
 
 
 
@@ -99,11 +99,11 @@ Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bit
       
 `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
-12. Run the following command in CMD ༈ འོག་གི་བཀའ་བརྡ་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+12. Run the following command in Command Prompt ༈ འོག་གི་བཀའ་བརྡ་ Command Prompt ནང་བྲིས་ནས་གཏོང་དགོས། 
 
 `docker run -itd --name namsel -v /Users/drong/Desktop/namsel-ocr/data:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
-13. Press "share it" if the following message in picture appears.
+13. Press "share it" if the following message in picture appears. ༈ གཤམ་གྱི་བརྡ་ལན་ཤར་ཚེ་ "share it" ནོན། 
  
        ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
 
