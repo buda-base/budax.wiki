@@ -1,10 +1,10 @@
 # རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས།
 Content | དཀར་ཆག
 ------|----------
-[Basick Usage]() | [བཀོལ་སྤྱོད་ལམ་སྟོན།]()
-[Trouble Shooting]() | [དཀའ་གནད་སེལ་བ།]() 
-[Install in Windows]()| [འཇུག་སྤྲོད།]() 
-[Advanced Usage]()| [བེད་སྤྱོད་གཞན།]() 
+[Basick Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#basic-usage-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93) | [བཀོལ་སྤྱོད་ལམ་སྟོན།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#basic-usage-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)
+[Trouble Shooting](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#trouble-shooting-%E0%BD%91%E0%BD%80%E0%BD%A0%E0%BD%82%E0%BD%93%E0%BD%91%E0%BD%A6%E0%BD%BA%E0%BD%A3%E0%BD%96) | [དཀའ་གནད་སེལ་བ།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#trouble-shooting-%E0%BD%91%E0%BD%80%E0%BD%A0%E0%BD%82%E0%BD%93%E0%BD%91%E0%BD%A6%E0%BD%BA%E0%BD%A3%E0%BD%96) 
+[Install in Windows](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#install-in-windows-%E0%BD%A6%E0%BE%92%E0%BD%BA%E0%BD%A0%E0%BD%B4%E0%BD%81%E0%BD%B4%E0%BD%84%E0%BD%82%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BD%80%E0%BE%B3%E0%BD%91%E0%BD%93%E0%BD%84%E0%BD%A0%E0%BD%87%E0%BD%B4%E0%BD%82%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91)| [འཇུག་སྤྲོད།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#install-in-windows-%E0%BD%A6%E0%BE%92%E0%BD%BA%E0%BD%A0%E0%BD%B4%E0%BD%81%E0%BD%B4%E0%BD%84%E0%BD%82%E0%BE%B3%E0%BD%BC%E0%BD%82%E0%BD%80%E0%BE%B3%E0%BD%91%E0%BD%93%E0%BD%84%E0%BD%A0%E0%BD%87%E0%BD%B4%E0%BD%82%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91) 
+[Advanced Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#advanced-usage)| [བེད་སྤྱོད་གཞན།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#advanced-usage) 
 
 ## Basic Usage: བཀོལ་སྤྱོད་ལམ་སྟོན།
 
@@ -62,29 +62,24 @@ Then do the following steps. ༈ གཤམདུ་གསལ་བ་བཞི�
 ## Install in Windows སྒེའུ་ཁུང་གློག་ཀླད་ནང་འཇུག་སྤྲོད།
 1. Requirments. ༈ དགོས་ངེས་ཆ་རྐྱེན་ཁག
 
-System | Requirments
+System/གློག་ཀླད། | Requirments/དགོས་ངེས་ཆ་རྐྱེན། 
 ------|----------
-Windows| Window 10 Pro, 64bits 
-Windows| Windows 8, 64bits
+Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Window 10 Pro, 64bits 
+Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bits
 
-གློག་ཀླད། | དགོས་ངེས་ཆ་རྐྱེན་རྣམས།
-------|----------
-སྒེའུ་ཁུང་རྟགས་ཅན། | Window 10 Pro, 64bits 
-སྒེའུ་ཁུང་རྟགས་ཅན། | Windows 8, 64bits
+2. download docker here. ༈ འོག་གི་དྲ་ཐག་བརྒྱུད་ནས་ docker མཉེན་ཆས་ཕབ་ལེན་བྱོས། 
+     *  [Docker for Windows ༈ སྒེའུ་ཁུང་གློག་ཀླད།](https://github.com/buda-base/budax/releases/download/v.2.0.0.3159/Docker.for.Windows.Installer.exe)
 
-2. download docker here. འོག་གི་དྲ་ཐག་བརྒྱུད་ནས་ docker མཉེན་ཆས་ཕབ་ལེན་བྱོས། 
-     *  [Docker for Windows སྒེའུ་ཁུང་གློག་ཀླད།](https://github.com/buda-base/budax/releases/download/v.2.0.0.3159/Docker.for.Windows.Installer.exe)
-
-3. Double Click on downloaded file **Docker.for.Windows.Installer.exe** to Install the docker
-4. Start docker by double click on the docker icon
-5. Press "ok" if message in the following picture appears. 
+3. Double Click on downloaded file **Docker.for.Windows.Installer.exe** to Install the docker. ༈ ཕབ་ལེན་བྱས་ཟིན་པའི་ཡིག་ཆ་Docker.for.Windows.Installer.exe སྟེང་རྡེབ་གནོན་བྱས་ནས་འཇུག་སྤྲོད་བྱ་དགོས། 
+4. Start docker by double click on the docker icon. ༈ ཌོ་ཁར་མཉེན་ཆས་སྟེང་རྡེབ་གནོན་བྱོས། 
+5. Press "ok" if message in the following picture appears. གཤམ་གྱི་བརྡ་ལན་ཤར་ཚེ་ "ok" སྟེང་ནོན། 
       
       ![hyper-v](https://github.com/buda-base/budax/blob/master/Namselocrhyperv.PNG?raw=true)
-6. [Download docker-namsel-ocr image here. དྲ་ཐག་འདི་བརྒྱུད་ནས་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
+6. [Download docker-namsel-ocr image here. ༈ དྲ་ཐག་འདི་བརྒྱུད་ནས་docker-namsel-ocr image ཕབ་ལེན་བྱོས།](https://github.com/buda-base/budax/releases/download/v.2.2.0/namsel.latest.zip)
 
-7. load docker-namsel-ocr image file. ཕབ་ལེན་བྱས་ཟིན་པའི་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ཌོ་ཁར་ནང་དུ་ཡར་འཇུག་བྱེད་སྟངས། 
+7. load docker-namsel-ocr image file. ༈ ཕབ་ལེན་བྱས་ཟིན་པའི་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ཌོ་ཁར་ནང་དུ་ཡར་འཇུག་བྱེད་སྟངས། 
 
-    * Open the command Prompt and load the file as by writting following command. 
+    * Open the command Prompt and load the file as by writting following command. ༈ 
 
 *  `docker load < /Users/drong/Desktop/namsel.latest.tar `
 
@@ -92,19 +87,19 @@ Windows| Windows 8, 64bits
 
 
 
-9. Create folder on your desktop རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
+9. Create folder on your desktop. ༈ རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
         
          namsel-ocr/data
 
-10. Copy the folder path from your computer. རང་ཉིད་ཀྱི་གློག་ཀླད་ལས་བཟོས་མ་ཐག་པའི་རྣམ་གསལ་ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
+10. Copy the folder path from your computer. ༈ རང་ཉིད་ཀྱི་གློག་ཀླད་ལས་བཟོས་མ་ཐག་པའི་རྣམ་གསལ་ཡིག་སྣོད་ཀྱི་ཁ་བྱང་བཤུས། 
         
       དཔེར་ན།   /Users/drong/Desktop/namsel-ocr/data
 
-11. Replace the [PATH] in the following command with folder address གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་ PATH ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
+11. Replace the [PATH] in the following command with folder address ༈ གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་ PATH ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
       
 `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
-12. Run the following command in CMD འོག་གི་བཀའ་བརྡ་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+12. Run the following command in CMD ༈ འོག་གི་བཀའ་བརྡ་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
 
 `docker run -itd --name namsel -v /Users/drong/Desktop/namsel-ocr/data:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
@@ -112,7 +107,7 @@ Windows| Windows 8, 64bits
  
        ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
 
-14. That's it! Ready to use the namsel OCR. Check the [Basic Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows))  to do the OCR. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
+14. That's it! Ready to use the namsel OCR. Check the [Basic Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#basic-usage-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)  to do the OCR. ༈ འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་[དབུ་ལ་གཟིགས།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#basic-usage-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)
 
 ## Advanced Usage:
 
