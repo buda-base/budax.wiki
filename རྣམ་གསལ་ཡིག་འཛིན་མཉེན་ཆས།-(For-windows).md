@@ -83,7 +83,7 @@ Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bit
 
 *  `docker load < /Users/drong/Desktop/namsel.latest.tar `
 
-    * Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. ༈ སྐབས་འདིའི་ **/Users/drong/Desktop/namsel.latest.tar** ནི་རང་ཉིད་ཀྱི་གློག་ཀླད་ནང་གོང་དུ་ཕབ་ལེན་བྱས་མ་ཐག་པའི་ཡིག་ཆའི་ཁ་བྱང་ཡིན། འདིའི་ཚབ་ལ་དོ་བདག་རང་ཉིད་ཀྱི་གློག་ཀླད་ནང་ཕབ་ལེན་བྱས་པའི་ཡིག་ཆའི་ཁ་བྱང་བླུགས།  
+    * Where **/Users/drong/Desktop/namsel.latest.tar** is the file path. Replace it with file path from your computer. ༈ སྐབས་འདིའི་ **/Users/drong/Desktop/namsel.latest.tar** ནི་གློག་ཀླད་ནང་གོང་དུ་ཕབ་ལེན་བྱས་མ་ཐག་པའི་ཡིག་ཆའི་ཁ་བྱང་ཡིན། འདིའི་ཚབ་ལ་དོ་བདག་རང་ཉིད་ཀྱི་གློག་ཀླད་ནང་ཕབ་ལེན་བྱས་པའི་ཡིག་ཆའི་ཁ་བྱང་བླུགས།  
 
 
 
@@ -111,10 +111,12 @@ Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bit
 
 ## Advanced Usage:
 
-Changing the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
-འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་མཐར་གྱི་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། 
-
 `docker exec namsel ./preprocess [threshold value] l2`
+
+Above command is to Change the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
+འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་ནང་གི་ [threshold Value] ཚབ་ལ་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། དེའི་མཐར་གྱི་ཨིན་ཇི་ཡི་གེ་lདང་ཨང་གྲངས་2 གཉིས་ནི་བཤེར་པར་གཅིག་གི་ངོས་ལ་ཤོག་ངོས་གཉིས་ཅན་ཚོའི་ཆེད་དུ་ཡིན། 
+For Example, དཔེར་ན། 
+`docker exec namsel ./preprocess 30 l2`
 
 གནས་ཚུལ་རྒྱས་པ་དགོས་ཚེ་གཤམ་གྱི་དྲ་རྒྱར་གཟིགས།
 
