@@ -13,21 +13,21 @@ Content | དཀར་ཆག
 
 3. start namsel with the following command: ༈ བཀའ་བརྡ་འམ་Terminal ནང་དུ་གཤམ་གྱི་ཡི་གེ་བླུགས་ནས་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་འགོ་འཛུགས་བྱེད་དགོས། 
 
-- `docker start namsel`
+       `docker start namsel`
 
 4. put tiff Black&White images in the “data” folder: ༈ དངོས་སུ་ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་ངེས་པར་.tiff Black&White ཡིན་དགོས། པར་དེ་དག་data ཞེས་པའི་ཡིག་སྣོད་ནང་ལྡུག་དགོས། 
 
 5. run namsel with one of the following command: ༈ ཁྱེད་ཀྱིས་ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་ཆའི་རིགས་སམ་བཟོ་ལྟ་དེ་དཔེ་ཆ་སྣ་རིང་pecha རེད་དམ་དེང་དུས་དེབ་གཟུགས་ book རེད། རང་གིས་ཡིག་འཛིན་བྱ་རྒྱུའི་རིགས་གང་ཡིན་ལྟར། གཤམ་གྱི་ཚིག་དུམ་གཉིས་ཀྱི་གང་རུང་ཞིག་ངོ་བཤུ་བྱས་ཏེ་བཀའ་བརྡ་འམ་ Terminal ནང་བླུགས་ཏེ་མངགས།
 
-- `docker exec namsel ./pecha`
+       `docker exec namsel ./pecha`
 
-- `docker exec namsel ./book`
+       `docker exec namsel ./book`
 
 6. get your text in the “ocr_output.txt” file: ༈ ཡིག་འཛིན་བྱས་ཟིན་པ་རྣམས་ data ཟེར་བའི་ཡིག་སྣོད་ནང་ .txt ཞེས་པ་དེ་ཡིན།
 
 7. put new images and OCR them again with the same command: ༈ བཤེར་པར་རམ་པར་བརྗེས་ནས་ཡང་བསྐྱར་གོང་བཞིན་ཡིག་འཛིན་བྱ་ཆོག 
 
-- `docker exec namsel ./pecha`
+       `docker exec namsel ./pecha`
 
 
 ## Trouble-shooting ༈ དཀའ་གནད་སེལ་བ།
@@ -40,9 +40,9 @@ Content | དཀར་ཆག
   
 - Run the following command one by one. ༈ གཤམ་གྱི་ཚིག་དུམ་རེ་རེ་བཞིན་ Terminal ནང་བྲིས་ནས་གཏོང་དགོས། 
           
-- `Docker stop namsel`
+       `Docker stop namsel`
 
-- `Docker rm namsel`
+       `Docker rm namsel`
 
 ## Install ༈ འཇུག་སྤྲོད།
 1. Requirments. ༈ དགོས་ངེས་ཆ་རྐྱེན་ཁག
@@ -65,7 +65,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 
 5. load docker-namsel-ocr image file ༈ ཌོ་ཁར་(Docker)མཉེན་ཆས་དང་རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས་གཉིས་ཀྱི་མཐུད་སྦྱོར་མ་ལག་ཕབ་ལེན་བྱ་དགོས། 
         
-- `docker load < /Users/jyo/Desktop/namsel.latest.tar` ༈ ཀུ་ཤུ་གློག་ཀླང་ནང་ `Terminal` སྒོ་ཕྱེས་ཏེ་ `docker load <`འདི་བྲིས་རྗེས། ད་ལྟ་ཕབ་ལེན་དང་unzip བྱས་མ་ཐག་པའི་ཡིག་ཆ་དེ་དེའི་འཕྲོར་བླུགས་ཏེ་མངགས་ན་ཐད་ཀར་མཐུད་སྦྱོར་བྱ་འགྲོ། དཔེར་ན། `docker load < /Users/jyo/Desktop/namsel.latest.tar` ལྟ་བུ་ཞིག་ཡིན།
+   `docker load < /Users/jyo/Desktop/namsel.latest.tar` ༈ ཀུ་ཤུ་གློག་ཀླང་ནང་ `Terminal` སྒོ་ཕྱེས་ཏེ་ `docker load <`འདི་བྲིས་རྗེས། ད་ལྟ་ཕབ་ལེན་དང་unzip བྱས་མ་ཐག་པའི་ཡིག་ཆ་དེ་དེའི་འཕྲོར་བླུགས་ཏེ་མངགས་ན་ཐད་ཀར་མཐུད་སྦྱོར་བྱ་འགྲོ། དཔེར་ན། `docker load < /Users/jyo/Desktop/namsel.latest.tar` ལྟ་བུ་ཞིག་ཡིན།
 
 6. Create folder on your desktop ༈ རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་ཅིག་བཟོ་དགོས། 
         
@@ -77,7 +77,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 
 9. Replace the [PATH] in the following command with folder address ༈ གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་སྒོར་རྟགས་ནང་ཡོད་པའི་ [PATH] ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
       
-- `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
+       `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
 10. Run the following command in Terminal ༈ གོང་གི་ཡིག་ཆའི་ཁ་བྱང་བརྗེ་བསྒྱུར་བྱས་པ་དེ་སྡེབ་གཅིག་ལ་ངོ་བཤུ་བྱས་ཏེ་འོག་གི་བཀའ་བརྡ་འམ་ Terminal ནང་བླུགས་ཏེ་གཏོང་དགོས། 
 
@@ -85,12 +85,21 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 
 11. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
 
+
+## ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
+   
+   ཡིག་གཟུགས་ཆེ་ཆུང་གི་ཚད་གཞི་ལོན་མེད་ཚེ་ཡིག་འཛིན་ཏག་ཏག་མི་ཡོང་བའི་དཀའ་ངལ་འཕྲད་སྲིད། དེའི་དཀའ་ངལ་སེལ་བ་ལ་དང་པོ། ཡིག་གཟུགས་ཆེ་ཆུང་གི་ཚད་ལེན་དགོས། དེ་ཡི་གེ་རེ་རེ་བཞིན་མི་དགོས་པར་ཤད་གཅིག་པུ་ལ་ཚད་བླངས་པས་ཆོག་སྟེ། ཤད་ཀྱི་རིང་ཚད་ལ་པིག་ཟེལ pixels 100 ཡི་སྒང་ལ་ཡོད་དགོས། བལྟ་ཚུལ་གཤམ་གྱི་འགུལ་རིས་ལ་གཟིགས།
+
+
+ཚད་འཇལ་བྱེད་མཉེན་ཆས་དེ་ནི་[XNView ཕབ་ལེན་དགོས་ན་འདིར་སྣུན།](https://download.xnview.com/XnViewMP-mac.dmg) 
+
+
 ## Advanced Usage:
 
 Changing the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
 ༈ འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་མཐར་གྱི་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། 
 
-- `docker exec namsel ./preprocess [threshold value] l2`
+       `docker exec namsel ./preprocess [threshold value] l2`
 
 གནས་ཚུལ་རྒྱས་པ་དགོས་ཚེ་གཤམ་གྱི་དྲ་རྒྱར་གཟིགས།
 
