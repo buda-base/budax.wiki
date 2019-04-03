@@ -1,9 +1,12 @@
 # རྣམ་གསལ་ཡིག་འཛིན་མཉེན་ཆས།
 Content | དཀར་ཆག
-------- | -------
+---------- | ----------
 [Basic Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#basic-usage--%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93) | [བཀོལ་སྤྱོད་ལམ་སྟོན།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#basic-usage--%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)
 [Trouble-Shooting](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#trouble-shooting--%E0%BD%91%E0%BD%80%E0%BD%A0%E0%BD%82%E0%BD%93%E0%BD%91%E0%BD%A6%E0%BD%BA%E0%BD%A3%E0%BD%96) | [དཀའ་གནད་སེལ་བ།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#trouble-shooting--%E0%BD%91%E0%BD%80%E0%BD%A0%E0%BD%82%E0%BD%93%E0%BD%91%E0%BD%A6%E0%BD%BA%E0%BD%A3%E0%BD%96)
 [Install in Mac](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#install--%E0%BD%A0%E0%BD%87%E0%BD%B4%E0%BD%82%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91) | [ཐོག་མར་འཇུག་སྤྲོད་བྱ་ཚུལ།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#install--%E0%BD%A0%E0%BD%87%E0%BD%B4%E0%BD%82%E0%BD%A6%E0%BE%A4%E0%BE%B2%E0%BD%BC%E0%BD%91)
+[Standart for OCR]() | [ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།]()
+[Advanced Usage]() | [ཐབས་ལམ་གཞན།]()
+
 
 ## Basic Usage: ༈ བཀོལ་སྤྱོད་ལམ་སྟོན།
 
@@ -86,26 +89,33 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 11. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
 
 
-## ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
+## Standart for OCR ༈ ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
    
+- ༡. ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་(format)ངེས་པར་དུ་ .tif black&white ཡིན་དགོས། 
+- ༢. བཤེར་པར་གྱི་ངོས་སུ་རི་མོ་དང་། ནག་ནོག ཧ་ཅང་གསལ་དོད་མེད་པ། འདྲ་པར་སོགས་ཡོད་ཚེ་ཡིག་འཛིན་བྱ་མི་ཐུབ།
+- ༣. ཡིག་གཟུགས་ཆེ་ཙམ་དགོས་པས། ཤད་ཚད་གཞི་ལྟར་བཟུངས་ཡོད། ཤད་ཀྱི་ཆེ་ཚད་100 ཡི་སྒང་ལ་ཡོད་དགོས། ཚད་གཞི་འདི་འཇལ་ཚུལ་གཤམ་གྱི་འགུལ་བརྙན་སྒང་བསྣུན་ཏེ་གཟིགས། 
+- ༤. གོང་གི་ཆ་རྐྱེན་ལྟར་བྱས་རུང་ད་དུང་ཡིག་འཛིན་ཏག་ཏག་ཡོང་མེད་ཚེ། མ་གཞིའི་བཤེར་པར་ཀྱི་ཆེ་ཆུང་དེ་ཉིས་བརྒྱ་ལ་བསྒྱུར་དགོས། བསྒྱུར་ཚུལ་གཤམ་གྱི་འགུལ་བརྙན་སྒང་བསྣུན་ཏེ་གཟིགས།
+- ༥. ཐབས་ལམ་གཞན་ཞིག thershold ཟེར་བ་འདི་བཀོལ་དགོས་ཏེ། གཤམ་གྱི་སྡེ་ཚན་*ཐབས་ལམ་གཞན་* ཟེར་བ་ལ་གཟིགས། 
+
+
+
    ཡིག་གཟུགས་ཆེ་ཆུང་གི་ཚད་གཞི་ལོན་མེད་ཚེ་ཡིག་འཛིན་ཏག་ཏག་མི་ཡོང་བའི་དཀའ་ངལ་འཕྲད་སྲིད། དེའི་དཀའ་ངལ་སེལ་བ་ལ་དང་པོ། ཡིག་གཟུགས་ཆེ་ཆུང་གི་ཚད་ལེན་དགོས། དེ་ཡི་གེ་རེ་རེ་བཞིན་མི་དགོས་པར་ཤད་གཅིག་པུ་ལ་ཚད་བླངས་པས་ཆོག་སྟེ། ཤད་ཀྱི་རིང་ཚད་ལ་པིག་ཟེལ pixels 100 ཡི་སྒང་ལ་ཡོད་དགོས། བལྟ་ཚུལ་གཤམ་གྱི་འགུལ་རིས་ལ་གཟིགས།
 
 [<p align="center">
   <img width="600" height="350" src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Things%20(40).png?raw=true"></p>](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/002.gif?raw=true)
 
-[gif]
 
-ss (https://vimeo.com/198716884)
+ཚད་འཇལ་བྱེད་མཉེན་ཆས་འདི་ནི་[XNView](https://download.xnview.com/XnViewMP-mac.dmg) ཀུ་ཤུ་ནང་ཕབ་ལེན་བྱ་དགོས་ན་འདིར་སྣུན།
 
-ཚད་འཇལ་བྱེད་མཉེན་ཆས་དེ་ནི་[XNView](https://download.xnview.com/XnViewMP-mac.dmg) (ཀུ་ཤུ།)ཕབ་ལེན་དགོས་ན་འདིར་སྣུན།
-
-
-## Advanced Usage:
+## Advanced Usage: ༈ ཐབས་ལམ་གཞན།
 
 Changing the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
-༈ འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་མཐར་གྱི་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། 
+༈ འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡ་འམ་Terminal ཀྱི་མཐའི་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། འདི་གཙོ་བོ་ཡིག་འབྲུ་ཆེ་རུ་གཏོང་བྱེད་ཅིག་ཡིན།
+ 
+དཔེར་ན། `docker exec namsel ./1book [threshold value]` ཡིན། འདིར་ [threshold value] ཞེས་པའི་ཚབ་ལ་ཨང་ཀི་ཉི་ཤུ་ནས་བཞི་བཅུ་བར་འབྲི་དགོས།
 
        `docker exec namsel ./preprocess [threshold value] l2`
+
 
 གནས་ཚུལ་རྒྱས་པ་དགོས་ཚེ་གཤམ་གྱི་དྲ་རྒྱར་གཟིགས།
 
