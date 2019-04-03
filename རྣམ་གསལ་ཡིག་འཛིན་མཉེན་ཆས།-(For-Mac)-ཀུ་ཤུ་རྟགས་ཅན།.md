@@ -37,7 +37,7 @@
       `container"73841d76d146dd45e297679604c7bca2a17631e9f6c70631aeeb26f7226dfabc". You have to remove (or rename) `
       `that container to be able to reuse that name.`
   
-- Run the following command one by one. ༈ གཤམ་དུ་ཡོད་པའི་ཚིག་དུམ་རེ་རེ་བཞིན་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
+- Run the following command one by one. ༈ གཤམ་གྱི་ཚིག་དུམ་རེ་རེ་བཞིན་ Terminal ནང་བྲིས་ནས་གཏོང་དགོས། 
           
 - `Docker stop namsel`
 
