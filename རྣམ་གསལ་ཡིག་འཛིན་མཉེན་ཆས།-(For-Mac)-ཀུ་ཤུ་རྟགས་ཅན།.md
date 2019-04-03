@@ -77,7 +77,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 
 9. Replace the [PATH] in the following command with folder address ༈ གོང་དུ་བཤུས་པའི་ཡིག་སྣོད་ཁ་བྱང་དེ་གཤམ་ཀྱི་སྒོར་རྟགས་ནང་ཡོད་པའི་ [PATH] ཞེས་པའི་ཚབ་ཏུ་ཆུགས།
       
-       `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
+     `docker run -itd --name namsel -v [PATH]:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash`
 
 10. Run the following command in Terminal ༈ གོང་གི་ཡིག་ཆའི་ཁ་བྱང་བརྗེ་བསྒྱུར་བྱས་པ་དེ་སྡེབ་གཅིག་ལ་ངོ་བཤུ་བྱས་ཏེ་འོག་གི་བཀའ་བརྡ་འམ་ Terminal ནང་བླུགས་ཏེ་གཏོང་དགོས། 
 
