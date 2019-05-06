@@ -86,7 +86,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 
 - དཔེར་ན། `docker run -itd --name namsel -v /Users/jyo/Desktop/namsel-ocr/data:/home/namsel-ocr/data thubtenrigzin/docker-namsel-ocr:latest bash` འདི་ལྟ་བུ་ཞིག་ཡིན།
 
-11. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་དབུ་ལ་གཟིགས།
+11. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་[དབུ་ལ་གཟིགས།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#basic-usage--%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)
 
 
 ## Standart for OCR ༈ ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
