@@ -36,7 +36,7 @@ Content | དཀར་ཆག
 
 `docker exec namsel ./1book [threshold value] l2`
 
-2. For the Pecha recognition:དཔེ་ཅ་སྣ་རིང་། 
+2. For the Pecha recognition: དཔེ་ཅ་སྣ་རིང་། 
 
 `docker exec namsel ./1pecha [threshold value]`
 
