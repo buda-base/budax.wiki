@@ -69,6 +69,19 @@ Check https://hub.docker.com/r/thubtenrigzin/docker-namsel-ocr/ for more informa
 
        `Docker rm namsel`
 
+2. If the message in the following picture appears. ༈ གལ་སྲིད་པར་ནང་དུ་ཡོད་པའི་དཀའ་གནད་བྱུང་ཚེ། 
+
+   <img src="https://github.com/buda-base/budax/blob/master/hyperv02.PNG" alt="Hyper-V" width="550" height="190">
+
+Then do the following steps. ༈ གཤམདུ་གསལ་བ་བཞིན་བྱོས། 
+* Open "Start". གློག་ཀླད་ཀྱི་ "Start" ༈ ཞེས་པའི་སྟེང་བསྣུན། 
+* Search and Open "Turn Window features on and off". ༈ "Turn Window features on and off" ཞེས་པ་འདི་བཙལ་ནས་ཁ་ཕྱེས་དགོས། 
+* Search for "Hyper-V" in the list. ༈ "Hyper-V" ཞེས་པ་འདི་འཚོལ། 
+* Select "Hyper-V". ༈ "Hyper-V" འདེམ། 
+* Press "Ok". ༈ དེ་ནས་ "Ok" ནོན། 
+* Press "restart computer". ༈ "restart computer" ནོན། 
+
+
 ## Install ༈ འཇུག་སྤྲོད།
 1. Requirments. ༈ དགོས་ངེས་ཆ་རྐྱེན་ཁག
 
