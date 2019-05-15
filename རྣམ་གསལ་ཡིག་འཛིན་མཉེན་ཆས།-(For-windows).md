@@ -40,7 +40,7 @@ Content | དཀར་ཆག
 
 `docker exec namsel ./1pecha [threshold value]`
 
-Above command is to Change the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
+Above commands are to Change the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
 
 འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་ནང་གི་ [threshold Value] ཚབ་ལ་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། དེང་དུས་ཀྱི་དཔེ་ཆའི་མཐར་གྱི་ཨིན་ཇི་ཡི་གེ་lདང་ཨང་གྲངས་2 གཉིས་ནི་བཤེར་པར་གཅིག་གི་ངོས་ལ་ཤོག་ངོས་གཉིས་ཅན་ཚོའི་ཆེད་དུ་ཡིན། 
 
