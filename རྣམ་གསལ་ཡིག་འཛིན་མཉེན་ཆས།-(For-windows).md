@@ -32,11 +32,11 @@ Content | དཀར་ཆག
 
 ## Advanced Usage:
 
-1. For the book recognition: དེང་དུས་དཔེ་ཆ། 
+1. For the book recognition: དེང་དུས་ཀྱི་དཔེ་ཆ། 
 
 `docker exec namsel ./1book [threshold value] l2`
 
-2. For the Pecha recognition: དཔེ་ཅ་སྣ་རིང་། 
+2. For the Pecha recognition: དཔེ་ཆ་སྣ་རིང་། 
 
 `docker exec namsel ./1pecha [threshold value]`
 
