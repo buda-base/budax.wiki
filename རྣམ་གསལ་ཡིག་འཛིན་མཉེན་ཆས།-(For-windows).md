@@ -34,11 +34,11 @@ Content | དཀར་ཆག
 
 1. For the book recognition: དེང་དུས་དཔེ་ཆ། 
 
-'docker exec namsel ./1book [threshold value] l2'
+`docker exec namsel ./1book [threshold value] l2`
 
 2. For the Pecha recognition:དཔེ་ཅ་སྣ་རིང་། 
 
-'docker exec namsel ./1pecha [threshold value]'
+`docker exec namsel ./1pecha [threshold value]`
 
 Above command is to Change the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
 
