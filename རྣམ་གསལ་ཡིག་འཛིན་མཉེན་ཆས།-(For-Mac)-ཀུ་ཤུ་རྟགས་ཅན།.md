@@ -33,6 +33,28 @@ Content | དཀར་ཆག
        `docker exec namsel ./pecha`
 
 
+## Advanced Usage:
+
+1. For the book recognition: དེང་དུས་ཀྱི་དཔེ་ཆ། 
+
+`docker exec namsel ./1book [threshold value] l2`
+
+2. For the Pecha recognition: དཔེ་ཆ་སྣ་རིང་། 
+
+`docker exec namsel ./1pecha [threshold value]`
+
+Above commands are to Change the text thickness by changing the number between -40 and 40 will help get better results with bad quality scans.
+
+འདིར་བཤེར་པར་གསལ་བོ་མེད་པ་ཁག་གི་ཡིག་འཛིན་གསལ་བོ་ཡོང་ཆེད་གཤམ་དུ་ཡོད་པའི་བཀའ་བརྡའི་ནང་གི་ [threshold Value] ཚབ་ལ་ཨང་གྲངས་ -40 ནས་ 40 བར་འཇོག་དགོས། དེང་དུས་ཀྱི་དཔེ་ཆའི་མཐར་གྱི་ཨིན་ཇི་ཡི་གེ་lདང་ཨང་གྲངས་2 གཉིས་ནི་བཤེར་པར་གཅིག་གི་ངོས་ལ་ཤོག་ངོས་གཉིས་ཅན་ཚོའི་ཆེད་དུ་ཡིན། 
+
+* For Example, དཔེར་ན། 
+`docker exec namsel ./1pecha 10 `
+
+གནས་ཚུལ་རྒྱས་པ་དགོས་ཚེ་གཤམ་གྱི་དྲ་རྒྱར་གཟིགས།
+
+Check https://hub.docker.com/r/thubtenrigzin/docker-namsel-ocr/ for more information!
+
+
 ## Trouble-shooting ༈ དཀའ་གནད་སེལ་བ།
 
 1.  IF you see the following Error ༈ གལ་སྲིད་འོག་གི་གནད་དོན་བྱུང་ཚེ། 
@@ -89,7 +111,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 11. འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་[དབུ་ལ་གཟིགས།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-Mac)-%E0%BD%80%E0%BD%B4%E0%BC%8B%E0%BD%A4%E0%BD%B4%E0%BC%8B%E0%BD%A2%E0%BE%9F%E0%BD%82%E0%BD%A6%E0%BC%8B%E0%BD%85%E0%BD%93%E0%BC%8D#basic-usage--%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)
 
 
-## Standart for OCR ༈ ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
+## Standard for OCR ༈ ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
    
 - ༡. ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་(format)ངེས་པར་དུ་ .tif black&white ཡིན་དགོས། 
 - ༢. བཤེར་པར་གྱི་ངོས་སུ་རི་མོ་དང་། ནག་ནོག ཧ་ཅང་གསལ་དོད་མེད་པ། འདྲ་པར་སོགས་ཡོད་ཚེ་ཡིག་འཛིན་བྱ་མི་ཐུབ།
