@@ -130,3 +130,22 @@ Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bit
        ![docker share it.](https://github.com/buda-base/budax/blob/master/dockersharedrive.PNG?raw=true)
 
 14. That's it! Ready to use the namsel OCR. Check the [Basic Usage](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#basic-usage-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)  to do the OCR. ༈ འདི་ནས་Docker དང་རྣམ་གསལ་མཉེན་ཆས་གཉིས་ཕབ་ལེན་བྱས་ཚར་བ་ཡིན། ད་ནི་མཉེན་ཆས་འདི་གཉིས་བཀོལ་ཏེ་ཡིག་འཛིན་དངོས་བྱེད་དགོས་ཏེ། ཡིག་འཛིན་དངོས་སུ་བྱེད་པའི་ལས་རིམ་གྱི་འགྲོ་སྟངས་དེ་ཤོག་ངོས་འདིའི་[དབུ་ལ་གཟིགས།](https://github.com/buda-base/budax/wiki/%E0%BD%A2%E0%BE%A3%E0%BD%98%E0%BC%8B%E0%BD%82%E0%BD%A6%E0%BD%A3%E0%BC%8B%E0%BD%A1%E0%BD%B2%E0%BD%82%E0%BC%8B%E0%BD%A0%E0%BD%9B%E0%BD%B2%E0%BD%93%E0%BC%8B%E0%BD%98%E0%BD%89%E0%BD%BA%E0%BD%93%E0%BC%8B%E0%BD%86%E0%BD%A6%E0%BC%8D-(For-windows)#basic-usage-%E0%BD%96%E0%BD%80%E0%BD%BC%E0%BD%A3%E0%BD%A6%E0%BE%A4%E0%BE%B1%E0%BD%BC%E0%BD%91%E0%BD%A3%E0%BD%98%E0%BD%A6%E0%BE%9F%E0%BD%BC%E0%BD%93)
+
+
+## Standard for OCR ༈ ཡིག་འཛིན་བྱ་རྒྱུའི་ཡིག་གཟུགས་ཀྱི་ཚད་གཞི།
+   
+- ༡. ཡིག་འཛིན་བྱ་རྒྱུའི་བཤེར་པར་གྱི་རྣམ་སྒྲིག་(format)ངེས་པར་དུ་ .tif black&white ཡིན་དགོས། 
+- ༢. བཤེར་པར་གྱི་ངོས་སུ་རི་མོ་དང་། ནག་ནོག ཧ་ཅང་གསལ་དོད་མེད་པ། འདྲ་པར་སོགས་ཡོད་ཚེ་ཡིག་འཛིན་བྱ་མི་ཐུབ།
+- ༣. ཡིག་གཟུགས་ཆེ་ཙམ་དགོས་པས། ཤད་ཚད་གཞི་ལྟར་བཟུངས་ཡོད། ཤད་ཀྱི་ཆེ་ཚད་100 ཡི་སྒང་ལ་ཡོད་དགོས། ཚད་གཞི་འདི་འཇལ་ཚུལ་གཤམ་གྱི་འགུལ་བརྙན་སྒང་བསྣུན་ཏེ་གཟིགས། 
+- ༤. གོང་གི་ཆ་རྐྱེན་ལྟར་བྱས་རུང་ད་དུང་ཡིག་འཛིན་ཏག་ཏག་ཡོང་མེད་ཚེ། མ་གཞིའི་བཤེར་པར་ཀྱི་ཆེ་ཆུང་དེ་ཉིས་བརྒྱ་ལ་བསྒྱུར་དགོས། བསྒྱུར་ཚུལ་གཤམ་གྱི་འགུལ་བརྙན་སྒང་བསྣུན་ཏེ་གཟིགས།
+- ༥. ཐབས་ལམ་གཞན་ཞིག thershold ཟེར་བ་འདི་བཀོལ་དགོས་ཏེ། གཤམ་གྱི་སྡེ་ཚན་*ཐབས་ལམ་གཞན་* ཟེར་བ་ལ་གཟིགས། 
+
+
+
+   ཡིག་གཟུགས་ཆེ་ཆུང་གི་ཚད་གཞི་ལོན་མེད་ཚེ་ཡིག་འཛིན་ཏག་ཏག་མི་ཡོང་བའི་དཀའ་ངལ་འཕྲད་སྲིད། དེའི་དཀའ་ངལ་སེལ་བ་ལ་དང་པོ། ཡིག་གཟུགས་ཆེ་ཆུང་གི་ཚད་ལེན་དགོས། དེ་ཡི་གེ་རེ་རེ་བཞིན་མི་དགོས་པར་ཤད་གཅིག་པུ་ལ་ཚད་བླངས་པས་ཆོག་སྟེ། ཤད་ཀྱི་རིང་ཚད་ལ་པིག་ཟེལ pixels 100 ཡི་སྒང་ལ་ཡོད་དགོས། བལྟ་ཚུལ་གཤམ་གྱི་འགུལ་རིས་ལ་གཟིགས།
+
+[<p align="center">
+  <img width="600" height="350" src="https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/Things%20(40).png?raw=true"></p>](https://github.com/buda-base/digitization-guidelines/blob/master/docs/img/002.gif?raw=true)
+
+
+ཚད་འཇལ་བྱེད་མཉེན་ཆས་འདི་ནི་[XNView](https://download.xnview.com/XnViewMP-mac.dmg) ཀུ་ཤུ་ནང་ཕབ་ལེན་བྱ་དགོས་ན་འདིར་སྣུན།
