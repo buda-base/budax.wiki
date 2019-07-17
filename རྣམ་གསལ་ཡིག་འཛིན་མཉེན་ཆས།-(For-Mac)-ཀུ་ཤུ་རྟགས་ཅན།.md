@@ -65,9 +65,9 @@ Check https://hub.docker.com/r/thubtenrigzin/docker-namsel-ocr/ for more informa
   
 - Run the following command one by one. ༈ གཤམ་གྱི་ཚིག་དུམ་རེ་རེ་བཞིན་ Terminal ནང་བྲིས་ནས་གཏོང་དགོས། 
           
-       `Docker stop namsel`
+       `docker stop namsel`
 
-       `Docker rm namsel`
+       `docker rm namsel`
 
 
 ## Install ༈ འཇུག་སྤྲོད།
@@ -95,7 +95,7 @@ Mac    | Mac hardware must be 2010 and newer, MacOS Sierra 10.12
 
 6. Create folder on your desktop ༈ རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་ཅིག་བཟོ་དགོས། 
         
-- namsel-ocr/data ༈ ཡིག་སྣོད་དེའི་མིང་ལ་namsel-OCR དང་དེའི་ནང་གསེས་ཡིག་སྣོད་ལ་tada ཞེས་པ་ཞིག་བཟོ་དགོས།
+- namsel-ocr/data ༈ ཡིག་སྣོད་དེའི་མིང་ལ་namsel-ocr དང་དེའི་ནང་གསེས་ཡིག་སྣོད་ལ་dataཞེས་པ་ཞིག་བཟོ་དགོས། སྐབས་འདིའི་ཡིག་སྣོད་ཀྱི་མིང་གི་ཡི་གེ་ཚང་མ་ཡིག་ཆུང་ཡིན་དགོས་པ་མ་ཟད་བར་སྟོང་ཡོད་མི་ཆོག
 
 7. Copy the folder path ༈ ཡིག་སྣོད་ཀྱི་ཁ་བྱང་ངོ་བཤུ་བྱ་དགོས། 
         
