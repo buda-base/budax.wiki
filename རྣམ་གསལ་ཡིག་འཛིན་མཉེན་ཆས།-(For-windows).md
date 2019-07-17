@@ -62,9 +62,9 @@ Check https://hub.docker.com/r/thubtenrigzin/docker-namsel-ocr/ for more informa
   
   *  Run the following command one by one. ༈ གཤམ་དུ་ཡོད་པའི་ཚིག་དུམ་རེ་རེ་བཞིན་ CMD ནང་བྲིས་ནས་གཏོང་དགོས། 
           
-`Docker stop namsel`
+`docker stop namsel`
 
-`Docker rm namsel`
+`docker rm namsel`
 
 
 2. If the message in the following picture appears. ༈ གལ་སྲིད་པར་ནང་དུ་ཡོད་པའི་དཀའ་གནད་བྱུང་ཚེ། 
@@ -109,7 +109,7 @@ Windows/སྒེའུ་ཁུང་རྟགས་ཅན།| Windows 8, 64bit
 
 
 
-9. Create folder on your desktop. ༈ རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། 
+9. Create folder on your desktop. ༈ རང་ཉིད་ཀྱི་གློག་ཀླད་འཆར་ངོས་སུ་ཡིག་སྣོད་བཟོས། སྐབས་འདིའི་ཡིག་སྣོད་ཀྱི་མིང་གི་ཡི་གེ་ཚང་མ་ཡིག་ཆུང་ཡིན་དགོས་པ་མ་ཟད་བར་སྟོང་ཡོད་མི་ཆོག
         
          namsel-ocr/data
 
